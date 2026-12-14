@@ -23,4 +23,4 @@ cat /output/entry.txt
 
 `ENTRY_OUTPUT` overrides the destination for local checks.
 No dependencies, no network, nothing random: every run writes
-the identical 111 bytes.
+the identical 108 bytes.
